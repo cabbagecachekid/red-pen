@@ -96,7 +96,7 @@ Fix: let sentence length follow the meaning. If two sentences are the same lengt
 
 ## 10. Voice-register swerve
 
-A paragraph that opens grounded and human, then pivots into abstract industry-speak — or the reverse. The swerve is the tell; a model often can't hold one voice across a paragraph.
+A paragraph that opens grounded and human, then pivots into abstract industry-speak, or the reverse. The swerve is the tell; a model often can't hold one voice across a paragraph.
 
 > Before: "I sat with twelve contractors at their job sites and watched them lose an hour a day to paperwork. This represents a significant opportunity to optimize operational throughput across the verticalized construction value chain."
 > After: "I sat with twelve contractors and watched them lose an hour a day to paperwork. That hour is the problem worth solving."
@@ -107,7 +107,7 @@ Pick the register the human half is in and stay there.
 
 ## 11. Builder / startup subculture slang
 
-"Vibe coding," "shipping," "hot takes," "cracked at," "in the arena," "building in public." These read as in-group performance in formal application or client copy. (In a casual builder Discord they're native — context matters.)
+"Vibe coding," "shipping," "hot takes," "cracked at," "in the arena," "building in public." These read as in-group performance in formal application or client copy. (In a casual builder Discord they're native. Context matters.)
 
 > Fix: substitute the neutral substance-equivalent. "Shipping fast" → "releasing working versions quickly." "Cracked engineer" → "exceptional engineer."
 
@@ -115,7 +115,7 @@ Pick the register the human half is in and stay there.
 
 ## 12. Unfalsifiable universal claims
 
-"Everyone," "all," "every," "universally," "across the board," "no one," "always." These are the AI-pitch tell: a model smooths a specific observation into a sweeping one because the sweeping version sounds more impressive. The opposite is true — specificity is credible, universality is suspicious.
+"Everyone," "all," "every," "universally," "across the board," "no one," "always." These are the AI-pitch tell: a model smooths a specific observation into a sweeping one because the sweeping version sounds more impressive. The opposite is true: specificity is credible, universality is suspicious.
 
 > Before: "This affects everyone who files taxes."
 > After: "Every contractor I interviewed hit this in their first week."
@@ -124,19 +124,22 @@ The test: would a domain expert who read the actual data nod, or wince? Universa
 
 ---
 
-## 13. Sincerity adverbs: "honestly," "quietly"
+## 13. Sincerity adverbs: "honestly," "quietly," "silently"
 
-"Honestly," "quietly," and their kin ("genuinely," "truly," "frankly") as sentence dressing. A model reaches for them to *perform* candor or understatement — "honestly, the best part was…", "a quietly powerful feature", "it quietly does the work." A human who is being honest doesn't announce it; a thing that is quiet doesn't need the adverb.
+"Honestly," "quietly," "silently," and their kin ("genuinely," "truly," "frankly") as sentence dressing. A model reaches for them to *perform* candor or understatement: "honestly, the best part was…", "a quietly powerful feature", "it quietly does the work", "edits that silently changed a claim." A human who is being honest doesn't announce it; a thing that is quiet doesn't need the adverb.
 
 > Before: "Honestly, this was the part that quietly changed how the team worked."
 > After: "This changed how the team worked."
 
 The test: delete the adverb. If the sentence loses nothing, it was a tell.
 
+If the adverb stood for a fact, state the fact. "Silently" often means that nobody was told or asked. Say that: "without asking the author," "with no error message." State only a fact that the text or the author confirms. If you can only guess the fact, delete the adverb and ask the author what it stood for. A guessed fact is a new claim, and this pack does not add claims.
+
 ---
 
 ## Calibration notes
 
-- **Don't over-correct.** A document with zero em dashes, zero contrast pairs, and uniformly medium sentences reads as flattened — another kind of tell. The goal is human density, not zero.
+- **Don't over-correct.** A document with zero em dashes, zero contrast pairs, and uniformly medium sentences reads as flattened, another kind of tell. The goal is human density, not zero.
+- **Don't swap a tell for its nearest synonym.** Removing "quietly" and writing "silently" keeps the tell. So does replacing every em dash with a semicolon. An earlier version of this pack made the first swap in its own files. Delete the word, or state the fact it stood for.
 - **Quoted material and the author's own verbatim phrasing are exempt.** If the author chose a word, don't "fix" it as a tell; flag it only if they ask.
 - **Industry terms are not tells.** "Funnel," "discovery," "wireflow," "design system" are domain vocabulary. Keep them. The tells are rhetorical patterns, not jargon.

@@ -30,7 +30,7 @@ Same point, no putdown. The contrast is now about *the author's method*, not oth
 
 All-answers copy reads as closed. A single genuine question about the reader's specific work signals engagement and confidence (only the insecure feel they must have every answer).
 
-> Add, for a cover letter: "What I can't tell from the outside is how you weigh research signal against velocity when they conflict — that trade-off is the part I'd most want to get into."
+> Add, for a cover letter: "What I can't tell from the outside is how you weigh research signal against velocity when they conflict. That trade-off is the part I'd most want to get into."
 
 ### 4. Generosity
 
@@ -38,7 +38,7 @@ Credit shared wins as shared. Background characters who exist only to receive th
 
 ### 5. Live-question
 
-Name something you're still figuring out. For research and AI roles this is the credential, not a weakness — the field rewards people who can hold uncertainty honestly.
+Name something you're still figuring out. For research and AI roles this is the credential, not a weakness: the field rewards people who can hold uncertainty honestly.
 
 > "I'm still working out where qualitative signal should override a clean quant result. I have instincts; I don't have a rule yet."
 
@@ -46,10 +46,10 @@ Name something you're still figuring out. For research and AI roles this is the 
 
 ## JD-mirror (dimension 6)
 
-Lifting the job description's most distinctive language verbatim reads as parroting — the reader wrote those words, they recognize them instantly, and it signals the author is reflecting rather than thinking.
+Lifting the job description's most distinctive language verbatim reads as parroting: the reader wrote those words, they recognize them instantly, and it signals the author is reflecting rather than thinking.
 
 - **Flag:** vivid action verbs the JD leans on ("kill," "ship," "anticipate"), slogan-style summaries ("strategy-level, not feature-level"), JD-specific coinages.
-- **Fine:** soft echoes — the author paraphrases the concept in their own register. That shows comprehension without mimicry.
+- **Fine:** soft echoes: the author paraphrases the concept in their own register. That shows comprehension without mimicry.
 
 > JD says: "We move fast and kill our darlings."
 > Parrot (flag): "I move fast and kill my darlings."
@@ -64,14 +64,14 @@ The failure mode: a stranger telling a company what's wrong with their business.
 Flag lines that diagnose the client's reality:
 - "the highest-risk feature in your product"
 - "the biggest open strategic question is whether users will pay for premium"
-- "if users don't trust it, they won't complain — they'll just leave"
+- "if users don't trust it, they won't complain, they'll just leave"
 
 What to bring instead:
 - **Craft:** the research methodology, the rigor, how the author works.
 - **Relevant market understanding:** framed as common-knowledge landscape, not personal revelation.
 - **Relevant experience:** what the author has done that's adjacent.
 
-Describe what the research can *surface*; do not preview the conclusions. The conclusions are what the client is paying to learn — handing them over for free in a proposal is both presumptuous and bad business.
+Describe what the research can *surface*; do not preview the conclusions. The conclusions are what the client is paying to learn. Handing them over for free in a proposal is both presumptuous and bad business.
 
 > Before: "Your onboarding is where you're losing premium conversions."
 > After: "Onboarding is a common drop-off point in products like this; the research would show whether and where it's happening for your users specifically."
@@ -87,7 +87,7 @@ When the attached artifact is polished and hand-built, an unsolicited "happy to 
 
 The format you chose and tuned *is* the deliverable. Let it stand.
 
-**When format flexibility is genuinely appropriate:** the underlying artifact is rough on purpose — a markdown doc, a quick recording, a working draft. Then "I can drop this into whatever format works for you" is helpful, not self-undermining.
+**When format flexibility is genuinely appropriate:** the underlying artifact is rough on purpose: a markdown doc, a quick recording, a working draft. Then "I can drop this into whatever format works for you" is helpful, not self-undermining.
 
 ---
 

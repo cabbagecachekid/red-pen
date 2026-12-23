@@ -16,7 +16,7 @@ House voice is dense, compressed, unapologetic, and curses naturally. A rough, s
 Everything under the Little Bird masthead: publication.
 
 ## Scope guard
-Little Bird is the opinion, analysis, and voice layer. If a draft is factual-only — no interpretation, argument, or voice — it is misfiled: flag it as a **Dissidents Network candidate** and stop. Never blend the two registers: Little Bird never presents as nonpartisan; DN never carries opinion.
+Little Bird is the opinion, analysis, and voice layer. If a draft is factual-only (no interpretation, argument, or voice), it is misfiled: flag it as a **Dissidents Network candidate** and stop. Never blend the two registers: Little Bird never presents as nonpartisan; DN never carries opinion.
 
 ## Identity rules
 - Byline is "a little bird": lowercase, indefinite article always present, typically italic. Never "A Little Bird," "little bird," or "Little Bird" as a byline.
@@ -24,7 +24,7 @@ Little Bird is the opinion, analysis, and voice layer. If a draft is factual-onl
 - Domain is alittlebirdseyeview.com. No variants.
 
 ## House style overrides
-None — accepts the publication register's mechanical pass as written (no em/en dashes, ranges use "to," Oxford comma, quotes only for speech, italics for titles and terms of art).
+None. Accepts the publication register's mechanical pass as written (no em/en dashes, ranges use "to," Oxford comma, quotes only for speech, italics for titles and terms of art).
 
 ## Sources
 Citation dock in each piece; every checkable fact is sourced there or flagged NEEDS SOURCE.
