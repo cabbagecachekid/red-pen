@@ -133,7 +133,7 @@ The test: would a domain expert who read the actual data nod, or wince? Universa
 
 The test: delete the adverb. If the sentence loses nothing, it was a tell.
 
-If the adverb stood for a fact, state the fact. "Silently" often means that nobody was told or asked. Say that: "without asking the author," "with no error message." If you cannot name the fact, the adverb was dressing.
+If the adverb stood for a fact, state the fact. "Silently" often means that nobody was told or asked. Say that: "without asking the author," "with no error message." State only a fact that the text or the author confirms. If you can only guess the fact, delete the adverb and ask the author what it stood for. A guessed fact is a new claim, and this pack does not add claims.
 
 ---
 
