@@ -32,7 +32,7 @@ Built to [Anthropic's skill-authoring best practices](https://platform.claude.co
 
 ## Install
 
-Skills do **not** sync between Claude Code, Claude Desktop, and the API. Install on each surface you use.
+Install on each surface you use. Skills you add to Claude Code are not uploaded to claude.ai, and the API needs its own upload. One exception runs the other way: skills enabled on your claude.ai account are downloaded into Claude Code (terminal sessions need v2.1.273 or later).
 
 ### Claude Code
 
@@ -49,7 +49,7 @@ To update later: `/plugin marketplace update red-pen`.
 
 **Option B: manual (clone and copy)**
 
-Copy whichever skill folders you want into `~/.claude/skills/` (global) or `<project>/.claude/skills/` (project-scoped). Claude Code auto-discovers them on next launch.
+Copy whichever skill folders you want into `~/.claude/skills/` (global) or `<project>/.claude/skills/` (project-scoped). Claude Code picks them up within the current session; if one does not appear, run `/reload-skills`.
 
 ```bash
 git clone https://github.com/cabbagecachekid/red-pen.git
@@ -65,7 +65,7 @@ Standalone copies run the `job-seeker` register (the v0.1 behaviour). Registers 
 
 ### Claude Desktop / claude.ai
 
-Each skill uploads as its own zipped folder. Works on every plan, including Free; it just needs code execution turned on (Settings, then Capabilities, then "Code execution and file creation").
+Each skill uploads as its own zipped folder. Works on every plan, including Free; it just needs code execution turned on (Settings, then Capabilities, then "Code execution and file creation", which the updated Settings layout calls "Create and edit files").
 
 1. Clone the repo and zip each skill folder:
    ```bash
@@ -73,7 +73,7 @@ Each skill uploads as its own zipped folder. Works on every plan, including Free
    cd red-pen/skills
    for s in ai-written-check cringe-check full-review; do zip -r "$s.zip" "$s"; done
    ```
-2. In Claude Desktop, go to **Settings → Capabilities → Skills** and upload each `.zip` separately.
+2. In the Claude app, click **Plugins** in the sidebar (or go to claude.ai/plugins), click **Add**, then **Upload plugin**, and upload each `.zip` separately. If your sidebar still shows **Customize**, go to Customize, then Skills, click "+", then "+ Create skill", then "Upload a skill". This menu has moved more than once; [Using Skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude) has the current steps.
 3. Start a chat and ask for a "cringe check" or "AI-written check". The skill triggers automatically.
 
 Standalone copies run the `job-seeker` register (the v0.1 behaviour). Registers and profiles need the plugin install or the cloned repo.
