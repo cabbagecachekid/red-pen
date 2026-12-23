@@ -33,7 +33,7 @@ This is the reason the pack exists: AI editing can change the size of a claim th
 
 The rules below are the inflation form. The job there is to catch any claim that asserts more authority, scope, or origin than the source supports, and to **surface and ask rather than inflate.**
 
-### Never silently upgrade scope
+### Never upgrade scope without asking
 If an edit makes a claim bigger than the raw material (broader ownership, a larger team, more authority, an earlier origin, a founding role), STOP, flag the gap, and ask. Do not polish an inflated claim into a "fact."
 
 ### Scope-amplifier watchlist
@@ -87,7 +87,7 @@ Flag every unsourced verifiable fact as **"verify before sending."** Don't let a
 
 ## Output & process reminders (from SKILL.md, repeated for standalone runs)
 
-- Before/after diff table with a **Why** column. No silent edits.
+- Before/after diff table with a **Why** column. No edits outside the table.
 - List **what was kept out** and why.
 - Pair options with an explicit, honest **recommendation**.
 - Use the **author's own words** verbatim when given.
