@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f5f1e8">
 
 <title>red-pen: keep AI-assisted writing honest and yours</title>
-<meta name="description" content="Three composable Claude skills that keep AI-assisted writing honest and yours: an AI-written check, a cringe check, and a full-review orchestrator with an anti-inflation pass.">
+<meta name="description" content="Three Claude skills that keep AI-assisted writing honest and yours: an AI-written check, a cringe check, and a full review that keeps each claim the size of your record.">
 
 <!-- favicon: inline SVG, no separate file. paper square, red pen stroke. -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5f1e8'/%3E%3Cpath d='M6 25 L24 7' stroke='%23d21f0f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -14,7 +14,7 @@
 <!-- social card. large-image card using docs/og.png (1200x630); URLs assume GitHub Pages from docs/. -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="red-pen: keep AI-assisted writing honest and yours">
-<meta property="og:description" content="Three composable Claude skills that catch machine tells, cocky positioning, and silently inflated claims before your copy goes out.">
+<meta property="og:description" content="Three Claude skills that find machine tells, cocky positioning, and inflated claims before you send your copy.">
 <meta property="og:url" content="https://cabbagecachekid.github.io/red-pen/">
 <meta property="og:image" content="https://cabbagecachekid.github.io/red-pen/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cabbagecachekid.github.io/red-pen/og.png">
 <meta name="twitter:title" content="red-pen: keep AI-assisted writing honest and yours">
-<meta name="twitter:description" content="Three composable Claude skills that catch machine tells, cocky positioning, and silently inflated claims before your copy goes out.">
+<meta name="twitter:description" content="Three Claude skills that find machine tells, cocky positioning, and inflated claims before you send your copy.">
 
 <style>
   /* ---- palette: red-pen manuscript (warm paper, black ink, deep red for the
@@ -242,7 +242,7 @@
   <header class="hero">
     <p class="wordmark rise">red-pen</p>
     <h1 class="rise d2">A second reader that <mark>will not flatter you.</mark></h1>
-    <p class="lede rise d3">Three composable Claude skills that keep AI-assisted writing honest and yours. Built for resumes, cover letters, portfolio pages, case studies, proposals, and bios; and, since v0.2, calibrated by register for editorials and essays too.</p>
+    <p class="lede rise d3">Three Claude skills that keep AI-assisted writing honest and yours. Use them for resumes, cover letters, portfolio pages, case studies, proposals, and bios. Since v0.2, a register also calibrates them for editorials and essays.</p>
     <div class="hero-cta rise d3">
       <div class="cmd">
         <code>/plugin marketplace add cabbagecachekid/red-pen</code>
@@ -255,31 +255,31 @@
   <!-- THE PROBLEM -->
   <section>
     <p class="eyebrow">Why this exists</p>
-    <h2>Small edits inflate silently.</h2>
-    <p>red-pen came out of a real problem. While refining a resume and portfolio with AI, edits crept in that silently inflated a claim. "Solo," meaning "I did this project myself," drifted into something like "founded and ran a research program." Plain headers turned into generic filler that could have belonged to anyone.</p>
+    <h2>Small edits inflate claims.</h2>
+    <p>red-pen started with a real problem. During AI edits to a resume and a portfolio, a claim became bigger. "Solo" meant "I did this project myself." After some edits, it said something like "founded and ran a research program." Plain headers became generic filler that could fit any person.</p>
     <p class="demo"><s>founded and ran a research program</s> <span class="fix">did this project myself</span></p>
-    <p>Nobody approved those changes. They just accumulated.</p>
-    <p>red-pen is not about hiding that you used AI. It assumes the healthy case: you are collaborating with Claude on your own writing. Its job is to make sure the result still says what you meant and claims only what is true.</p>
+    <p>Nobody approved those changes. They accumulated one small edit at a time.</p>
+    <p>red-pen does not hide that you used AI. It assumes that you work with Claude on your own writing. It makes sure that the result still says what you meant and claims only what is true.</p>
   </section>
 
   <!-- THE WORKFLOW -->
   <section id="workflow">
     <p class="eyebrow">The full review</p>
     <h2>One review. Six passes.</h2>
-    <p class="lede">The editor's pass: a rigorous second reader that holds your writing to a standard before it goes out. Two passes hand off to the specialist skills; the orchestrator owns the rest.</p>
+    <p class="lede">full-review is the orchestrator. It reads your writing as a strict second reader before you send it. It gives two passes to the specialist skills and does the other four itself.</p>
     <article class="flow">
       <h3>full-review</h3>
-      <p class="promise">A before/after diff table with reasoning, and nothing in your file changes until you sign off.</p>
+      <p class="promise">You get a before/after table with a reason for each change. Nothing in your file changes until you sign off.</p>
       <ol class="rail">
         <li><span class="skill">ai-written-check</span> <span class="does">flags the mechanical tells of machine writing</span></li>
-        <li><span class="does">Operator vs. academic: does the copy position you as the person who shipped it</span></li>
-        <li><span class="does">Honesty and overclaim: the anti-inflation pass, the heart of it, never upgrades a claim's scope</span></li>
+        <li><span class="does">Register pass: for job-seeker, does the copy show you as the person who shipped the work</span></li>
+        <li><span class="does">Honesty and distortion: the main pass, where no claim becomes bigger or smaller than your record</span></li>
         <li><span class="skill">cringe-check</span> <span class="does">audits tone and positioning</span></li>
-        <li><span class="does">Voice register: one register per paragraph, no concrete-to-abstract swerve</span></li>
-        <li><span class="does">Fact verification: a source for every checkable claim, unsourced ones flagged</span></li>
-        <li class="gate"><span class="does">You sign off on the diff table. Nothing changes until you do.</span></li>
+        <li><span class="does">Voice register: each paragraph keeps one register, with no change from concrete to abstract</span></li>
+        <li><span class="does">Fact verification: a source for each claim that can be checked, and a flag on each claim that has none</span></li>
+        <li class="gate"><span class="does">You sign off on the table. Nothing changes until you do.</span></li>
       </ol>
-      <p class="why">Passes one and four hand off to the two specialist skills; full-review owns the other four. Install one skill or all three: full-review falls back to built-in notes when a specialist is not present.</p>
+      <p class="why">Passes one and four go to the two specialist skills. full-review does the other four. You can install one skill or all three. If a specialist is not installed, full-review uses its built-in notes for that pass.</p>
       <p class="say-label">Say this to Claude</p>
       <div class="cmd cmd--prose"><code>Run a full review on my cover letter before I send it to a hiring manager.</code><button type="button" data-copy>Copy</button></div>
     </article>
@@ -292,17 +292,17 @@
     <div class="skills">
       <div class="skill-card lead">
         <h3>full-review</h3>
-        <p>The orchestrator for high-stakes copy. Six passes, a before/after diff table, and nothing changes until you sign off. It delegates the AI-tells and tone passes to the specialists below and owns the honesty, positioning, register, and fact passes itself.</p>
+        <p>The orchestrator, for important copy. It does six passes and gives you a before/after table. Nothing changes until you sign off. It gives the AI-tells pass and the tone pass to the two specialists below. It does the register, honesty, voice, and fact passes itself.</p>
         <span class="say">&ldquo;Review my cover letter.&rdquo;</span>
       </div>
       <div class="skill-card">
         <h3>ai-written-check</h3>
-        <p>Flags the mechanical tells of machine writing, from em dashes to engineered cadence, each with a concrete rewrite.</p>
+        <p>Flags the mechanical tells of machine writing, such as em dashes and engineered cadence. It gives a rewrite for each one.</p>
         <span class="say">&ldquo;Does this sound like AI?&rdquo;</span>
       </div>
       <div class="skill-card">
         <h3>cringe-check</h3>
-        <p>Audits tone and positioning: solo-hero framing, parroting the job description, overclaiming authority.</p>
+        <p>Audits tone and positioning. It looks for solo-hero framing, phrases copied from the job description, and claims of authority that you do not have.</p>
         <span class="say">&ldquo;Does this sound cocky?&rdquo;</span>
       </div>
     </div>
@@ -314,9 +314,9 @@
     <h2>What it will and will not do.</h2>
     <ul class="rules">
       <li><span class="k"><span>Sign-off first</span></span><span class="v">Review proposes; you dispose. Nothing in your file changes until you say so.</span></li>
-      <li><span class="k"><span>Never inflate, never deflate</span></span><span class="v">The record-fidelity pass never silently changes the size of a claim. If an edit would make a claim bigger than the truth, or smaller, it stops and asks. This holds under every register.</span></li>
-      <li><span class="k"><span>Preserve voice</span></span><span class="v">A rough, specific sentence beats a smooth, generic one. It subtracts noise; it does not add polish-paste.</span></li>
-      <li><span class="k"><span>Report the gaps</span></span><span class="v">Every review names which passes ran, what was left out, and which facts need a source before you send.</span></li>
+      <li><span class="k"><span>Never inflate, never deflate</span></span><span class="v">The honesty pass never changes the size of a claim without your approval. If an edit makes a claim bigger or smaller than the truth, the review stops and asks you. This rule applies to every register.</span></li>
+      <li><span class="k"><span>Preserve voice</span></span><span class="v">A rough, specific sentence is better than a smooth, generic sentence. The review removes noise. It does not add polish.</span></li>
+      <li><span class="k"><span>Report the gaps</span></span><span class="v">Each review tells you which passes ran, what it left out, and which facts need a source before you send.</span></li>
     </ul>
   </section>
 
@@ -324,11 +324,11 @@
   <section id="registers">
     <p class="eyebrow">New in v0.2</p>
     <h2>One mechanism, calibrated per kind of writing.</h2>
-    <p class="lede">Résumés inflate under AI editing. Editorials soften. The passes are the same; the direction of damage is not. So the calibration lives in two small config files, not in the skills.</p>
+    <p class="lede">AI editing makes resume claims bigger. It makes editorials softer. The passes are the same for both. Only the direction of the damage changes. So the calibration is in two small config files, and the skills stay the same.</p>
     <ul class="rules">
-      <li><span class="k"><span>Register</span></span><span class="v"><code>registers/&lt;name&gt;.md</code> says which way this kind of artifact drifts and what to watch for. The pack ships <code>job-seeker</code> (the original calibration, and the default) and <code>publication</code> (hedges, de-cursed words, false-balance closers). Add your own.</span></li>
-      <li><span class="k"><span>Profile</span></span><span class="v"><code>.red-pen/profile.md</code> in the folder where you write, from <code>profile.template.md</code>: your voice test, your never-phrases, your scope guard, and which register to use. Yours; not shipped.</span></li>
-      <li><span class="k"><span>Default</span></span><span class="v">No profile, no register named: <code>job-seeker</code>, exactly the v0.1 behaviour. Nothing you already rely on changes.</span></li>
+      <li><span class="k"><span>Register</span></span><span class="v"><code>registers/&lt;name&gt;.md</code> says in which direction AI editing changes this kind of writing, and what to look for. The pack includes <code>job-seeker</code> (the original calibration, and the default) and <code>publication</code> (hedges, de-cursed words, false-balance closers). You can add your own.</span></li>
+      <li><span class="k"><span>Profile</span></span><span class="v">Copy <code>profile.template.md</code> to <code>.red-pen/profile.md</code> in the folder where you write. It holds your voice test, your never-phrases, your scope guard, and the register to use. It is yours, and it is not part of the pack.</span></li>
+      <li><span class="k"><span>Default</span></span><span class="v">With no profile and no register named, the review uses <code>job-seeker</code>, as in v0.1. Nothing you already rely on changes.</span></li>
     </ul>
     <p class="credit">The <code>publication</code> register and its example profile are adapted from <em>little-bird-final-pass</em> by Bird (<a href="https://www.alittlebirdseyeview.com">alittlebirdseyeview.com</a>), MIT.</p>
   </section>
@@ -336,21 +336,21 @@
   <!-- INSTALL -->
   <section>
     <p class="eyebrow">Free, MIT-licensed</p>
-    <h2>Install in one command.</h2>
+    <h2>Install with two commands.</h2>
     <div class="install-step">
-      <p>In Claude Code, add the marketplace and install the pack:</p>
+      <p>In Claude Code, add the marketplace. Then install the pack:</p>
       <div class="cmd"><code>/plugin marketplace add cabbagecachekid/red-pen</code><button type="button" data-copy>Copy</button></div>
       <div class="cmd"><code>/plugin install red-pen@red-pen</code><button type="button" data-copy>Copy</button></div>
     </div>
     <div class="install-step">
-      <p>Prefer just one skill? Each folder under <code>skills/</code> stands alone. Copy it into <code>~/.claude/skills/</code>, or upload it as a skill on claude.ai. <code>full-review</code> falls back to built-in notes when the specialists are not installed.</p>
+      <p>Do you want only one skill? Each folder in <code>skills/</code> works alone. Copy the folder into <code>~/.claude/skills/</code>, or upload it as a skill on claude.ai. If the specialists are not installed, <code>full-review</code> uses its built-in notes.</p>
     </div>
   </section>
 
   <footer>
-    <p class="related">Part of a bigger kit: <a href="https://cabbagecachekid.github.io/neon-jetpack/">neon-jetpack</a> adds line editing, UX review, journey maps, and copyright to these three skills.</p>
+    <p class="related">red-pen is part of a bigger kit. <a href="https://cabbagecachekid.github.io/neon-jetpack/">neon-jetpack</a> adds line editing, UX review, journey maps, and copyright to these three skills.</p>
     <p>MIT license &middot; <a href="https://github.com/cabbagecachekid/red-pen">Source on GitHub</a> &middot; By <a href="https://github.com/cabbagecachekid">cabbagecachekid</a></p>
-    <p>No analytics, no trackers, no signup. It is a static page about free software.</p>
+    <p>This page has no analytics, no trackers, and no signup. It is a static page about free software.</p>
   </footer>
 
 </main>

@@ -2,7 +2,7 @@
 
 Three composable [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) that keep AI-assisted writing **honest and yours**: for resumes, cover letters, portfolio pages, case studies, proposals, and bios.
 
-They came out of a real problem: while refining a resume and portfolio *with* AI, edits crept in that silently inflated a claim. "Solo" (meant as *I did this project myself*) drifted into something like *founded and ran a research program*, alongside generic placeholder headers that weren't the author's voice at all. No one approved those changes; they just accumulated.
+They came out of a real problem: while refining a resume and portfolio *with* AI, edits crept in that inflated a claim. "Solo" (meant as *I did this project myself*) drifted into something like *founded and ran a research program*, alongside generic placeholder headers that weren't the author's voice at all. No one approved those changes; they just accumulated.
 
 `red-pen` does not hide that you used AI. It assumes the healthy case: you're collaborating with Claude to refine, expand, or draft your own writing. Its job is to make sure the result still **says what you meant and claims only what's true.**
 
@@ -18,7 +18,7 @@ The three are independent. Install one, two, or all three. `full-review` *delega
 
 ## Why "red-pen"
 
-It's the editor's pass: a rigorous second reader that holds your writing to a standard before it goes out. The record-fidelity pass is the heart of it. It **never silently changes the size of a claim.** If an edit makes something bigger than the truth (broader ownership, a larger team, an earlier origin, a founding role you didn't have), or smaller than it, it stops and *asks* rather than polishing the distortion into a "fact."
+It's the editor's pass: a rigorous second reader that holds your writing to a standard before it goes out. The record-fidelity pass is the heart of it. It **never changes the size of a claim without asking.** If an edit makes something bigger than the truth (broader ownership, a larger team, an earlier origin, a founding role you didn't have), or smaller than it, it stops and *asks* rather than polishing the distortion into a "fact."
 
 ## Design principles
 
