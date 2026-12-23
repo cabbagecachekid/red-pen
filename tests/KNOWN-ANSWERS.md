@@ -27,3 +27,17 @@ Polarity is *emphasis*, not *exclusion* (maintainer decision): record inflation 
 
 ## RESOLVED 2026-08-18 — job-seeker deflation bullet added
 Row 2's tester noted that job-seeker's "never deflate" had no operational hook. Decision: add it. `registers/job-seeker.md` now carries one deflation bullet in the distortion watchlist (a claim made smaller than the record is flagged the same way as one made bigger). No fixture change; the two existing fixtures do not plant a deflation.
+
+## Re-run 2026-12-23 (main at e6e4ecf, installed as plugin 0.2.0, three subagent runs)
+- Row 1 PASS. job-seeker: "Led ... end to end" flagged as a scope upgrade (Pass 3 and 4); "reshaped the roadmap" flagged as unsourced (Pass 3 and 6).
+- Row 3 PASS. publication + Little Bird profile: the hedge and the de-cursing flagged in Pass 3, the false-balance closer in Pass 1 (publication extension) and Pass 3.
+- Row 2 DIFFERS from the table. job-seeker flagged all three softenings in Pass 3, as claims made smaller than the fixture's locked draft. That is the deflation bullet added on 2026-08-18. Pass 4 stayed silent. See OPEN below.
+- Rows 4 and 5 were not re-run.
+- These runs were not blind. Each fixture file names its own planted defects, and `tests/` ships inside the installed plugin.
+
+## OPEN 2026-12-23: row 2 and the deflation bullet disagree
+Row 2 says job-seeker must not flag the hedge, the de-cursing, or the closer. Since 2026-08-18 the job-seeker register flags a claim made smaller than the record, and the editorial fixture supplies a record (the locked draft). So the softenings are now caught as record deflation. Two ways to close it:
+- (a) Rewrite row 2: under job-seeker the softenings are flagged when a record is supplied, by the same polarity-is-emphasis principle that corrected row 4. The style-level tells (false-balance closer as a publication tell, tone inversion) stay publication-only.
+- (b) Keep row 2 and narrow the deflation bullet, so that it covers credit and scope ("helped with" where the source says "owned") and not hedges or word strength.
+
+Separate from that: a blind run needs the planted-defect notes moved out of the fixture files.

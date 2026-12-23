@@ -1,6 +1,6 @@
 # Full Review — Per-Pass Detail
 
-Reference for `full-review`. SKILL.md has the process and output rules; this file has the full detail for the four passes this skill **owns** (2, 3, 5, 6). Passes 1 and 4 are delegated to the `ai-written-check` and `cringe-check` skills — they are not restated here, only pointed to.
+Reference for `full-review`. SKILL.md has the process and output rules; this file has the full detail for the four passes this skill **owns** (2, 3, 5, 6). Passes 1 and 4 are delegated to the `ai-written-check` and `cringe-check` skills. They are not restated here, only pointed to.
 
 ---
 
@@ -8,11 +8,13 @@ Reference for `full-review`. SKILL.md has the process and output rules; this fil
 
 **Apply the `ai-written-check` skill.** Its `references/TELLS.md` is the catalog; don't duplicate it.
 
-*Fallback only if that skill isn't installed* (10-second version — then recommend installing it): scan for em dashes, triple-list anaphora, "not X but Y" pairs, spatial/cost metaphors, "architect" as a verb, "across" overuse, engineered cadence, register swerves, builder slang, and universal claims ("everyone"). Flag with a rule name and a concrete rewrite. Density is the tell, not presence.
+*Fallback only if that skill isn't installed* (10-second version; then recommend installing it): scan for em dashes, triple-list anaphora, "not X but Y" pairs, spatial/cost metaphors, "architect" as a verb, "across" overuse, engineered cadence, register swerves, builder slang, and universal claims ("everyone"). Flag with a rule name and a concrete rewrite. Density is the tell, not presence.
 
 ---
 
-## Pass 2 — Operator vs. academic (owned)
+## Pass 2 — Register pass (owned; the register supplies the rule)
+
+The rule for this pass comes from the register file's `## Pass 2 rule`. Under `publication` it is the mechanical house-style pass in `registers/publication.md`. What follows is the `job-seeker` rule, operator vs. academic. It is also the default when no register is named.
 
 The question: does this read as someone who *ships product decisions* or someone who *studies and muses*? Hiring managers and clients buy the former.
 
@@ -25,12 +27,14 @@ Studying is the activity; the unblocked decision is the credential. If a line de
 
 ---
 
-## Pass 3 — Honesty / overclaim (owned) — the anti-inflation pass
+## Pass 3 — Honesty / distortion (owned)
 
-This is the reason the pack exists: AI editing can quietly *amplify* a claim the author never approved. The job here is to catch any claim that asserts more authority, scope, or origin than the source supports — and to **surface and ask rather than inflate.**
+This is the reason the pack exists: AI editing can change the size of a claim the author never approved. The register's `polarity.distortion` says which direction to look hardest: inflation for `job-seeker`, deflation for `publication`. A claim made bigger or smaller than the record is a finding under every register.
+
+The rules below are the inflation form. The job there is to catch any claim that asserts more authority, scope, or origin than the source supports, and to **surface and ask rather than inflate.**
 
 ### Never silently upgrade scope
-If an edit makes a claim bigger than the raw material — broader ownership, a larger team, more authority, an earlier origin, a founding role — STOP, flag the gap, and ask. Do not polish an inflated claim into a "fact."
+If an edit makes a claim bigger than the raw material (broader ownership, a larger team, more authority, an earlier origin, a founding role), STOP, flag the gap, and ask. Do not polish an inflated claim into a "fact."
 
 ### Scope-amplifier watchlist
 Trigger words that demand a match against what actually happened:
@@ -40,9 +44,9 @@ Trigger words that demand a match against what actually happened:
 - "didn't exist before," "first ever"
 
 ### Read "solo" conservatively
-"Solo" almost always means *individual contribution on a specific project* — not *sole founder of a function or program*. Never expand "solo" past per-project scope without explicit confirmation from the author.
+"Solo" almost always means *individual contribution on a specific project*, not *sole founder of a function or program*. Never expand "solo" past per-project scope without explicit confirmation from the author.
 
-> Real failure this pass exists to prevent: "solo" (meant as *I did this project by myself*) got edited into "founded and ran the research program" at a first UX job — an origination claim the author never made and a single reference check would destroy. The honest, still-strong version credits the specific project work, not a founding role.
+> Real failure this pass exists to prevent: "solo" (meant as *I did this project by myself*) got edited into "founded and ran the research program" at a first UX job. That is an origination claim the author never made, and a single reference check would destroy it. The honest, still-strong version credits the specific project work, not a founding role.
 
 ### Match the record, not the memory
 When raw material already sounds inflated ("built scalable processes from scratch," "established the operating model"), treat it as a question to verify, not a fact to keep. Did the author *originate* the thing, or join an existing team/system and improve it? "Joined an existing team and made it measurably better" is a strong, defensible claim.
@@ -53,7 +57,7 @@ When raw material already sounds inflated ("built scalable processes from scratc
 
 **Apply the `cringe-check` skill.** Its `references/POSITIONING.md` is the catalog; don't duplicate it.
 
-*Fallback only if that skill isn't installed* (10-second version — then recommend installing it): audit for solo-hero framing, positioning-against unnamed others, parroting the JD's distinctive phrases, prescribing a client's reality in proposals, undermining bespoke work with "happy to convert" offers, and false-parallelism that flattens hobby and enterprise scope.
+*Fallback only if that skill isn't installed* (10-second version; then recommend installing it): audit for solo-hero framing, positioning-against unnamed others, parroting the JD's distinctive phrases, prescribing a client's reality in proposals, undermining bespoke work with "happy to convert" offers, and false-parallelism that flattens hobby and enterprise scope.
 
 ---
 
@@ -62,7 +66,7 @@ When raw material already sounds inflated ("built scalable processes from scratc
 Read each paragraph for a register swerve: a grounded, human opening that pivots into abstract industry-speak (or vice versa). A model often can't hold one voice across a paragraph; a human author usually can. Pick the register the human half is in and bring the rest to it.
 
 > Swerve: "I sat with twelve users and watched them struggle. This surfaces a meaningful opportunity to optimize engagement across the conversion surface."
-> Fixed: "I sat with twelve users and watched them struggle. The struggle was always the same screen — that's the one to fix."
+> Fixed: "I sat with twelve users and watched them struggle. The struggle was always the same screen. That's the one to fix."
 
 ---
 
